@@ -1,0 +1,33 @@
+{
+ "n": 3560,
+ "name": "Film Photography Shoot Planner",
+ "function": "plans a film frames session: total time with buffer, frames per setup and shooting pace",
+ "palette": "#d97706",
+ "layout": "rail",
+ "port": 35600,
+ "defaults": [
+  36.0,
+  6.0,
+  10.0,
+  10.0
+ ],
+ "result": [
+  66.0,
+  6.0,
+  6.0,
+  32.73
+ ],
+ "inputs": [
+  "Frames planned",
+  "Setups / scenes",
+  "Minutes per setup",
+  "Buffer (%)"
+ ],
+ "outputs": [
+  "Session minutes (with buffer)",
+  "Frames per setup",
+  "Buffer minutes",
+  "Frames per hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"14\" y=\"26\" width=\"92\" height=\"68\" rx=\"6\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"8\"/><path d=\"M14 44 H106 M14 76 H106 M34 26 V94 M86 26 V94\" stroke=\"#d97706\" stroke-width=\"5\"/></svg>"
+}
